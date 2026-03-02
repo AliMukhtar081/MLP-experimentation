@@ -1,0 +1,2 @@
+final_rank_seed,from_stage,from_trial_idx,final_epochs,epochs_ran,best_val_acc,train_acc_at_best,gap_at_best,selection_score,param_count,activation,batch_norm,batch_size,dropout,gamma,hidden_dims,label_smoothing,lr_adamw,onecycle_anneal_strategy,onecycle_div_factor,onecycle_final_div_factor,onecycle_max_lr,onecycle_pct_start,optimizer,scheduler,step_size,train.early_stopping_patience,weight_decay
+1,stage1,19,40,27,0.80825,0.90725,0.09899999999999998,0.76415,1896463,gelu,True,64,0.4,0.4,"[1024, 768, 384]",0.12,0.0009,,,,,,adamw,step,6,6,0.002
